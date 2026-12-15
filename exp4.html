@@ -2,9 +2,7 @@
 <html> 
 <head> 
 <title>Form validate</title>
-<link rel="icon" type="image/png" 
-href="https://img.freepik.com/free-vector/gradient-t-logo template_23- 
-2149372726.jpg?semt=ais_hybrid&w=740&q=80"> 
+
 <style> 
 p{ 
 font-size: xx-large; 
@@ -36,18 +34,26 @@ id="text1" required><br><br>
 PASSWORD:&nbsp;&nbsp;<input type="password" id="pwd1" required maxlength="16"><br><br> 
 <input type="submit" value="SUBMIT"> 
 </form> 
-<script> 
-function formvalidation(){ 
-let 
-username=document.getElementById("text1").value; 
-let 
-password=document.getElementById("pwd1").value; if(username==""){ 
-alert("Username should not be empty.Please fill this"); 
-return false; 
-} 
-alert("Form Submitted Successfully"); 
-return true; 
-}
-</script> 
+ <script>
+        function formvalidation() {
+
+            let username =
+                document.getElementById("text1").value;
+
+            let password =
+                document.getElementById("pwd1").value;
+
+            if (username == "") {
+                alert("Username should not be empty. Please fill this");
+                return false;
+            }
+
+            alert("Form Submitted Successfully");
+            return true;
+        }
+    </script>
+
+
+
 </body> 
 </html> 

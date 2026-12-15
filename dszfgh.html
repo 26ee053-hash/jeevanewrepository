@@ -1,0 +1,67 @@
+ <!DOCTYPE html>
+ <html>
+    <head>
+        <title>Dynamic Web page</title>
+        <style>
+            body {
+                font-family:Arial;
+                text-align:center;
+                margin-top:50px;
+            }
+            input {
+                padding:10px;
+                width:250px;
+                border-radius:10px;
+                font-size:x-large;
+            }
+            button {
+                padding:10ox;
+                margin-left:10px;
+                border-radius:10px;
+                font-size: x-large;
+                background-color: blue;
+                color:white;
+                border:none;
+                cursor:pointer;
+
+                
+            }
+            ul {
+                list-style:none;
+                padding:0;
+            }
+            li {
+                background:lightgreen;
+                margin:5px auto;
+                width:300px;
+                padding:10px;
+                border-radius:10px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <h2 style="font-size:xx-large;">Dynamic To Do list</h2>
+        <input type="text" id="taskInput" 
+        placeholder="Enter a Task" required>
+        <button>Add Task</button>
+        <ul id="taskList"></ul>
+        <script>
+            function addTask() {
+                let taskInput=
+                document.getElementById("taskInput");
+                let tasklist=
+                document.getElementById("tasklist");
+                if(taskInput.value=="") {
+                    alert("Please enter a task");
+                    return;
+                }
+                let li=document.createElement(li);
+                li.innerText=taskInput.value;
+                taskList.appendChild(li); 
+                taskInput.value = ""
+
+            }
+        </script>
+    </body>
+ </html>
